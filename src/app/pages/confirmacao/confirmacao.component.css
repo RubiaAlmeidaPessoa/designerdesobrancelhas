@@ -1,0 +1,46 @@
+.confirm-container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.card {
+  background: #f9d7e2;
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 20px;
+  text-align: left;
+}
+
+.card p {
+  margin: 8px 0;
+  font-size: 1rem;
+}
+
+.botoes {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+}
+
+.btn-modificar, .btn-home {
+  width: 48%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn-modificar {
+  background: #e38aa1;
+  color: #fff;
+}
+
+.btn-home {
+  background: #d8d8d8;
+}

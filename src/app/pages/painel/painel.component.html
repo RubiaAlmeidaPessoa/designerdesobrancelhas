@@ -1,0 +1,31 @@
+<div class="painel-container">
+
+  <button class="btn-voltar" routerLink="/">← Voltar</button>
+
+  <h1>Painel de Agendamentos</h1>
+
+  <table class="agendamentos-table">
+    <thead>
+      <tr>
+        <th>Nome</th>
+        <th>Serviço</th>
+        <th>Data</th>
+        <th>Horário</th>
+        <th>Telefone</th>
+        <th>Email</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let item of agendamentos">
+        <td>{{ item.nome }}</td>
+        <td>{{ item.servico }}</td>
+        <td>{{ item.data }}</td>
+        <td>{{ item.horario }}</td>
+        <td>{{ item.telefone }}</td>
+        <td>{{ item.email }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+

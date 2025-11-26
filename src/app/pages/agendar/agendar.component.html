@@ -1,0 +1,45 @@
+<div class="container">
+  <button class="btn-voltar" routerLink="/">← Voltar</button>
+
+  <h1>Agendar Horário</h1>
+
+  <form class="form">
+
+    <!-- Serviço -->
+    <label for="servico">Serviço desejado:</label>
+    <select id="servico" [(ngModel)]="servico" name="servico">
+      <option value="" disabled selected>Selecione um serviço</option>
+      <option *ngFor="let item of servicos" [value]="item.nome">
+        {{ item.nome }} — R$ {{ item.preco }}
+      </option>
+    </select>
+
+    <!-- Data -->
+    <label for="data">Data:</label>
+    <input type="date" id="data" [(ngModel)]="data" name="data">
+
+    <!-- Horário -->
+    <label for="horario">Horário:</label>
+    <select id="horario" [(ngModel)]="horario" name="horario">
+      <option value="" disabled selected>Selecione um horário</option>
+      <option *ngFor="let h of horariosDisponiveis">
+        {{ h }}
+      </option>
+    </select>
+
+    <!-- Nome -->
+    <label for="nome">Nome completo:</label>
+    <input type="text" id="nome" [(ngModel)]="nome" name="nome">
+
+    <!-- Telefone -->
+    <label for="fone">Telefone / WhatsApp:</label>
+    <input type="text" id="fone" [(ngModel)]="telefone" name="telefone">
+
+    <!-- Email -->
+    <label for="email">E-mail:</label>
+    <input type="email" id="email" [(ngModel)]="email" name="email">
+
+    <button class="btn-confirmar" (click)="confirmar()">Confirmar Agendamento</button>
+  </form>
+</div>
+

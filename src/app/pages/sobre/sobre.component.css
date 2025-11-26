@@ -1,0 +1,87 @@
+.sobre-container {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #fff5f7, #fde8ef);
+  padding: 40px 20px;
+}
+
+/* BOTÃO VOLTAR */
+.btn-voltar {
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  color: #d87ea8;
+  font-weight: bold;
+}
+
+.btn-voltar:hover {
+  text-decoration: underline;
+}
+
+/* TÍTULO */
+.titulo {
+  text-align: center;
+  font-size: 32px;
+  color: #3c2a2a;
+  margin-bottom: 40px;
+}
+
+/* LAYOUT PRINCIPAL */
+.conteudo {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+/* PERFIL (ESQUERDA) */
+.perfil {
+  text-align: center;
+}
+
+.foto {
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 6px solid white;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.nome {
+  font-size: 22px;
+  color: #3c2a2a;
+  margin-top: 20px;
+}
+
+.cargo {
+  font-size: 14px;
+  color: #6b5a5a;
+}
+
+/* HISTÓRIA (DIREITA) */
+.historia-box {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 15px;
+  max-width: 500px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.historia-box h3 {
+  font-size: 20px;
+  color: #3c2a2a;
+  margin-bottom: 15px;
+}
+
+.historia-box p {
+  color: #5d4d4d;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.lista-cert li {
+  color: #5d4d4d;
+  margin-bottom: 6px;
+}

@@ -1,0 +1,20 @@
+<div class="confirm-container">
+
+  <h2>Agendamento Confirmado</h2>
+
+  <div class="card">
+    <p><strong>Serviço:</strong> {{ dados.servico }}</p>
+    <p><strong>Data:</strong> {{ dados.data }}</p>
+    <p><strong>Horário:</strong> {{ dados.horario }}</p>
+    <p><strong>Nome:</strong> {{ dados.nome }}</p>
+    <p><strong>Telefone:</strong> {{ dados.telefone }}</p>
+    <p><strong>E-mail:</strong> {{ dados.email }}</p>
+  </div>
+
+  <div class="botoes">
+    <button class="btn-modificar" (click)="modificar()">Modificar</button>
+    <button class="btn-home" (click)="voltarHome()">Voltar ao Início</button>
+  </div>
+
+</div>
+

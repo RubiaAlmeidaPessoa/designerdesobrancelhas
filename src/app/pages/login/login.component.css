@@ -1,0 +1,96 @@
+/* CONTAINER GERAL */
+.login-container {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #fff5f7, #fde8ef);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* BOTÃO DE VOLTAR */
+.btn-voltar {
+  align-self: flex-start;
+  margin-bottom: 25px;
+  background: transparent;
+  border: none;
+  color: #d87ea8;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-voltar:hover {
+  color: #c06690;
+  transform: translateX(-3px);
+}
+
+/* BOX DE LOGIN */
+.login-box {
+  background: white;
+  padding: 40px 50px;
+  border-radius: 16px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+}
+
+.login-box h2 {
+  font-size: 28px;
+  color: #3c2a2a;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #6b5a5a;
+  margin-bottom: 30px;
+}
+
+/* CAMPOS */
+.input-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  font-weight: 500;
+  color: #3c2a2a;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #d3b9c3;
+  background: #fff;
+  outline: none;
+  transition: 0.2s;
+}
+
+.input-group input:focus {
+  border-color: #d87ea8;
+  box-shadow: 0 0 4px rgba(216, 126, 168, 0.4);
+}
+
+/* BOTÃO LOGIN */
+.btn-login {
+  width: 100%;
+  padding: 12px;
+  background: #d87ea8;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+  margin-top: 10px;
+}
+
+.btn-login:hover {
+  opacity: 0.85;
+}

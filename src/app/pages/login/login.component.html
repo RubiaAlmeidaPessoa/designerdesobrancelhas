@@ -1,0 +1,41 @@
+<div class="login-container">
+
+  <!-- BOTÃO DE VOLTAR -->
+  <button class="btn-voltar" routerLink="/">← Voltar</button>
+
+  <div class="login-box">
+    <h2>Login da Designer</h2>
+
+    <p class="subtitle">Acesse o painel administrativo</p>
+
+    <!-- AQUI É A PARTE IMPORTANTE -->
+    <form (ngSubmit)="login()">
+
+      <div class="input-group">
+        <label for="email">E-mail</label>
+        <input 
+          id="email" 
+          type="email" 
+          placeholder="Digite seu e-mail"
+          [(ngModel)]="email"
+          name="email"
+          required
+        >
+      </div>
+
+      <div class="input-group">
+        <label for="senha">Senha</label>
+        <input 
+          id="senha" 
+          type="password" 
+          placeholder="Digite sua senha"
+          [(ngModel)]="senha"
+          name="senha"
+          required
+        >
+      </div>
+
+      <button class="btn-login">Entrar</button>
+    </form>
+  </div>
+</div>
